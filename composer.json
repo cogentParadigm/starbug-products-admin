@@ -13,7 +13,7 @@
     "namespace": "Starbug\\Products\\Admin"
   },
   "require": {
-    "starbug/products": "^0.9",
+    "starbug/products": "^0.9 || ^0.10",
     "starbug/menus": "^0.9",
     "starbug/wizard": "^0.9",
     "starbug/admin": "^0.9",
